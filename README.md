@@ -17,7 +17,7 @@
 | | |
 | --- | --- |
 | Aplikasi (deploy) | **https://panenpasti.vercel.app** |
-| Video demo | _[ISI URL YOUTUBE]_ |
+| Video demo | **https://youtu.be/nO_C2CmEPxk** |
 | Repositori | https://github.com/dhanesmd3/PanenPasti |
 
 ---
